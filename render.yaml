@@ -1,0 +1,9 @@
+yamlservices:
+  - type: web
+    name: cmie-mcp-connector
+    runtime: docker
+    repo: https://github.com
+    plan: free
+    envVars:
+      - key: CMIE_API_KEY
+        sync: false
